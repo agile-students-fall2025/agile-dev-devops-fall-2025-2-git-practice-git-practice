@@ -17,3 +17,6 @@ I found this article important because with the ever developing and growth of AI
 
 #### Andrew's comment
 I think the article was interesting because I also think that AI is an ever glooming topic and the fears of AI taking over is very much real so being able to read information on whether or not AI could take over was interesting.
+
+#### Andy's comment
+I like the quote from MIT professor Armando Solar‑Lezama “Everyone is talking about how we don’t need programmers anymore, and there’s all this automation now available,” which touches on your point about AI taking over our lives. Now that automation us available and in conversations, jobs are at risk. However, I think there's more potential here.
